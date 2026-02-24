@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let students = ["An",,"Hieu","Dung","Long","Linh"];
+        let scores = [8,9,7,8,9];
+        // //forEach
+        // students.forEach(function(element,index,arr) {
+        //     console.log("Giá trị phần tử:",element);
+        //     console.log("Chỉ số phần tử:",index);
+        //     console.log("Mảng ban đầu:",arr);
+        // });
+        //map
+        // let newScore = scores.map((element,index) =>{});
+        // console.log(newScore);
+        //filter
+        // let temp = students.filter((element=>element.includes("i"));
+        // let goodScores = scores.filter(element => element>=9);
+        // console.log(temp);
+        //some & every
+        // let check = scores.every((element) => element>=0);
+        // console.log(check);
+        // let checks = scores.some((element) => element < 0);
+        // console.log(checks);
+        //find & findIndex
+        // let findStudent = students.find((element) => element === "An");
+        // let findIndexStudent = students.findIndex((element) => element ==="An");
+        // console.log(findStudent);
+        // console.log(findIndexStudent);
+        //reduce
+        let totalScores = scores.reduce((accumulative,element,index)=> {
+            return accumulative+element;
+        });
+        console.log(totalScores);
+        
+    </script>
+</body>
+</html>
